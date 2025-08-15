@@ -1,0 +1,155 @@
+body {
+  background: linear-gradient(to right, #a0522d, #deb887);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+.card {
+  display: flex;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.5s ease-in;
+  margin-bottom: 15px;
+  max-width: 650px;
+}
+
+
+.card img.pic {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card img.pic:hover {
+  transform: scale(1.05);
+}
+
+
+.fact-box {
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fact-box p {
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+  color: black;
+  animation: typing 1.5s steps(40, end);
+}
+
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background-color: black;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: rgb(139, 118, 0);
+}
+
+.like-btn {
+  background-color: crimson;
+}
+
+
+.favorites {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 650px;
+  color: rgb(247, 15, 15);
+}
+
+.favorites h3 {
+  margin-top: 0;
+  color: black;
+}
+
+.favorites ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.favorites li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  margin-bottom: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: black;
+}
+
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+
+
+.saved-msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 5px;
+  animation: fadeInOut 1.5s ease;
+}
+
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
